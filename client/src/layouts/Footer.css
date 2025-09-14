@@ -1,0 +1,44 @@
+.container-footer {
+    background-color: aliceblue;
+    margin: 0;
+    padding: 20px;
+}
+
+.container-footer h1 {
+    text-align: center;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.col1 p {
+    font-size: 18px;
+
+}
+
+.col-2 p a {
+    text-decoration: none;
+    color: rgb(4, 23, 51);
+    font-size: 18px;
+}
+
+.col-2 p a:hover {
+    text-decoration: underline;
+    color: #088178;
+}
+
+.col-2 p:hover {
+    transform: scale(1.1);
+}
+
+.app-play div {
+    border: 2px solid #088178;
+    margin-bottom: 5px;
+    border-radius: 8px;
+}
+
+.footer-buttom {
+    text-align: center;
+}

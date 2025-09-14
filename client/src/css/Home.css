@@ -1,0 +1,173 @@
+.hero {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 50px;
+    background-color: blanchedalmond;
+
+}
+
+.hero-left {
+    width: 50%;
+}
+
+.hero-right .dm-photo {
+    width: 200px;
+    height: 200px;
+    border: 2px solid #088178;
+    border-radius: 50%;
+}
+
+.dm-photo img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: auto;
+}
+
+.hero-right {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.dm-details h4,
+p {
+    margin: 5px;
+}
+
+.social {
+    margin: 21px;
+}
+
+.social span {
+    padding: 7px 10px;
+    border: 1px solid #088178;
+    margin: 10px 5px;
+    cursor: pointer;
+}
+
+.social span:hover {
+    background-color: #088178;
+    color: #fff;
+}
+
+/* Main Section */
+.main {
+    display: flex;
+    justify-content: space-around;
+    background-color: #dddddd;
+    padding: 20px 0;
+}
+
+.main-left {
+    width: 40%;
+}
+
+.district-1 {
+    margin: 50px 0;
+}
+
+
+.main-left ul {
+    list-style: none;
+}
+
+
+.main-left ul li {
+    width: 35%;
+    float: left;
+    margin-bottom: 15px;
+}
+
+.main-left ul li::before {
+    content: ' \00BB';
+    margin-right: 5px;
+}
+
+.main-right {
+    width: 40%;
+    background-color: #fff;
+}
+
+.main-right h5 {
+    text-align: center;
+}
+
+.main-right ul {
+    padding: 5px 50px;
+}
+
+.main-right ul li {
+    padding-bottom: 8px;
+}
+
+/* End Main Section */
+
+.counting-area {
+    display: flex;
+    justify-content: space-evenly;
+    height: 300px;
+    background-image: url('../Assests/villagepanchayat.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative
+}
+
+.counting-area::before {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background: #fcdede;
+    opacity: 0.8;
+}
+
+
+.counting {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    position: relative;
+
+}
+
+.counting-1 {
+    width: 80px;
+    height: 80px;
+    border: 1px solid #088178;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.counting-1:hover {
+    background-color: #088178;
+
+}
+
+.counting-1 span {
+    font-size: 50px;
+    color: #088178;
+}
+
+.counting-1 span:hover {
+    color: #fff;
+
+}
+
+.counting p,
+h1 {
+    margin: 5px;
+
+
+
+}

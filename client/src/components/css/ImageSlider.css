@@ -1,0 +1,22 @@
+.image-slider {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+    /* margin: 20px 0; */
+}
+
+.image-slider .slick-dots {
+    bottom: -30px;
+}
+
+.image-slider img {
+    width: 100%;
+    max-height: 400px;
+    /* margin: auto; */
+    /* display: flex; */
+}
+
+/* .image {
+    display: flex;
+} */

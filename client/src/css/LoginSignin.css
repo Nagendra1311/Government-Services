@@ -1,0 +1,102 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 100px;
+    padding: 40px;
+    background: url('../Assests/registerbg.jpg') no-repeat;
+    background-size: cover;
+}
+
+.loginregister h1 {
+    text-align: center;
+    color: #088178;
+}
+
+
+.login-bg {
+    width: 50%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+}
+
+.login-bg img {
+    width: 100%;
+    height: 500px;
+}
+
+.loginregister {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.loginregister-right {
+    width: 100%;
+}
+
+.loginregister-right div {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.loginregister-right select {
+    width: 100%;
+    height: 45px;
+    padding: 5px;
+    font-size: 17px;
+    outline: none;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background: transparent;
+    color: #fff;
+}
+
+.loginregister-right select option {
+    background: #088178;
+    color: white;
+}
+
+.loginregister-right input {
+    width: 100%;
+    height: 45px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid #ced4da;
+    box-sizing: border-box;
+    background: transparent;
+    color: #fff;
+}
+
+.loginregister-right button {
+    width: 100%;
+    height: 40px;
+    background-color: #088178;
+    font-size: 20px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+.loginregister-right p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.loginregister-right a {
+    color: #fff;
+
+}
+
+.loginregister-right label {
+    color: white;
+    font-size: 20px;
+}
